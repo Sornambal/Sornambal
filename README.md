@@ -106,7 +106,7 @@ I’m a **Kaggle Top 3% global competitor**, where I focused on **feature engine
 ## 📬 Connect With Me
 
 - 📧 Email: **sornambalp97@gmail.com**
-- 💼 LinkedIn: https://www.linkedin.com/in/sornambal
+- 💼 LinkedIn: https://www.linkedin.com/in/sornambal-p-b789132b8/
 - 🌐 GitHub: https://github.com/Sornambal
 
 <p align="center">
