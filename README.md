@@ -3,135 +3,111 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Sornambal%20P&fontSize=40&fontColor=ffffff&animation=twinkling&fontAlignY=35" />
 </p>
 
-<h3 align="center">🎓 Pre-Final Year B.Tech IT Student | 🤖 AI & ML | 📊 Data Science | 💻 Software Enthusiast</h3>
+<h3 align="center">
+AI / ML Engineer | Applied Machine Learning, NLP & LLM Systems | Python
+</h3>
 
 <p align="center">
-  <a href="https://github.com/Sornambal"><img src="https://img.shields.io/github/followers/Sornambal?label=Followers&style=social" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/sornambal-p-b789132b8/"><img src="https://img.shields.io/badge/-Connect-blue?logo=Linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:sornambalp97@gmail.com"><img src="https://img.shields.io/badge/Email-sornambalp97%40gmail.com-red?logo=gmail&logoColor=white" alt="Gmail"></a>
+  <a href="https://github.com/Sornambal">
+    <img src="https://img.shields.io/github/followers/Sornambal?label=Followers&style=social" />
+  </a>
+  <a href="https://www.linkedin.com/in/sornambal">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:sornambalp97@gmail.com">
+    <img src="https://img.shields.io/badge/Email-sornambalp97%40gmail.com-red?logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## 🌟 About Me
+## 👋 About Me
 
-I’m a **pre-final year B.Tech student in Information Technology at KGISL Institute of Technology (CGPA: 9.29/10)**.  
-Passionate about **Artificial Intelligence, Data Science, and Full-Stack Development**, I love creating intelligent, data-driven solutions that solve real-world problems.  
+I’m **Sornambal P**, an **AI / ML Engineer–focused B.Tech Information Technology student (pre-final year)** with strong hands-on experience in **applied machine learning, NLP, and LLM-based systems**.
 
-🔍 My interests:  
-- 🤖 **Artificial Intelligence & Machine Learning** (Deep Learning, CNNs, NLP)  
-- 📊 **Data Analysis, Visualization & Predictive Modeling**  
-- 🌐 **Web Development** (Django, Flask, Streamlit, React, Gradio)  
-- 🔗 **API Integration** (Spotify, Adzuna, etc.)  
-- 📈 **Dashboards** with Power BI & Excel  
+I specialize in building **RAG-based applications, agentic workflows, and data-to-model pipelines** using **Python**, modern **transformer models**, and **LLM frameworks**. My work emphasizes **structured reasoning, model reliability, evaluation, and real-world deployment**, rather than isolated experimentation.
 
-💡 My vision: *To build impactful applications that merge AI with user-friendly experiences.*  
+I’m a **Kaggle Top 3% global competitor**, where I focused on **feature engineering, validation strategies, and generalization**, translating well into production-oriented ML systems.
 
 ---
 
-## 🛠️ Skills
+## 🧠 Core Expertise
 
-**Languages**: Python, Java, C,  JavaScript  
-**Databases**: MySQL, PostgreSQL, SQLite, MongoDB, Atlas  
-**Web Development**: HTML, CSS, JavaScript, React, Django, Flask, Streamlit, Firebase  
-**AI/ML**: Keras, TensorFlow Lite, Scikit-learn, HuggingFace, NLTK, ML Algorithms  
-**Data & Analytics**: Pandas, NumPy, Excel, Power BI  
-**Other Tools**: Git & GitHub, REST APIs, Deployment ( Render, Docker basics)  
-
----
-
-## 📂 Featured Projects
-
-### 🌾 [Crop Prediction Dashboard (Streamlit)](https://github.com/Sornambal/crop-prediction-streamlit)  
-Predicts the most suitable crop based on user inputs (temperature, pH, rainfall, etc.) using a trained ML model.  
-**Skills**: Streamlit, ML, Ngrok  
+- **Machine Learning & Deep Learning**: PyTorch, TensorFlow, Scikit-learn, LightGBM, CatBoost  
+- **LLMs & Agentic AI**: LangChain, LangGraph, autonomous agents, prompt engineering  
+- **NLP & Retrieval**: RAG pipelines, semantic search, embeddings  
+- **Vector Databases**: FAISS, Pinecone, SentenceTransformers  
+- **Data & Evaluation**: Feature engineering, cross-validation, ROC-AUC  
+- **APIs & Deployment**: FastAPI, Flask, Streamlit, Gradio  
+- **Databases**: MySQL, MongoDB  
+- **Programming**: Python, Java  
+- **Tools**: Git, GitHub, Kaggle  
 
 ---
 
-### 📊 [Beverage Sales & Profitability Dashboard](https://github.com/Sornambal/Beverage-Sales-Profitability-Dashboard)  
-Interactive Power BI dashboard analyzing beverage sales & profitability with real-time insights.  
-**Skills**: Power BI, Excel, Data Visualization  
+## 🚀 Featured Projects 
+
+### 🧠 Smart News Summarizer Agent (LLM + Agentic Workflow)
+**Tech**: Python · LangChain · FLAN-T5 · Groq API · Tavily · Flask  
+- Built an **autonomous LLM agent** that decides search queries, filters sources, and generates structured summaries  
+- Implemented a **multi-stage pipeline**: query generation → relevance ranking → extraction → report generation  
+- Reduced manual information review using automated NLP workflows  
+- Deployed as an API with live demo  
 
 ---
 
-### 📚 [Sentiment Analysis on Book Review](https://github.com/Sornambal/Sentiment-analysis-of-book-review)  
-Performs sentiment analysis using Naive Bayes + TF-IDF on book reviews.  
-**Skills**: NLP, NLTK, TF-IDF  
+### 📄 AI Notes Chatbot (RAG-Based QA System)
+**Tech**: SentenceTransformers · FAISS · FLAN-T5 · Gradio  
+- Document-aware chatbot answering questions from uploaded PDFs  
+- Implemented **vector similarity search** with FAISS  
+- Designed for **scalable retrieval-augmented generation**
 
 ---
 
-### 🎶 [AI Caption Generator with Song Recommendations](https://github.com/Sornambal/AI_CAPTION_GENERATOR_WITH-SONG-RECOMMENDATIONS)  
-Generates captions for images (BLIP) and recommends Spotify songs based on mood.  
-**Skills**: HuggingFace, Gradio, Spotify API  
+### 🧓 CareCircle – AI Elderly Care Assistant (Full-Stack System)
+**Tech**: Node.js · Express · MongoDB · React · Twilio  
+- Production-ready system for medicine reminders, SOS alerts, and caregiver dashboards  
+- Designed secure authentication and real-time notification workflows  
+- Architected backend to support future ML-driven health analytics
 
 ---
 
-### 💼 [Smart Job Finder (Flask)](https://github.com/Sornambal/-Smart-Job-Finder-App)  
-Fetches **real-time job listings** using Adzuna API and displays in a Flask web app.  
-**Skills**: Flask, REST API, Render Deployment  
-
----
-
-### 🏦 [Simple Online Banking System (C)](https://github.com/23IT50/Simple-online-banking-system)  
-Simple C-based banking system with accounts, deposits, withdrawals, and transfers.  
-**Skills**: C Programming  
-
----
-
-### 🍨 [Ice Cream Heaven Website](https://github.com/Sornambal/Ice-Cream-Heaven-Website)  
-A fun and vibrant website showcasing ice cream flavors.  
-**Skills**: HTML, CSS  
-
----
-
-### ➕ [Simple Calculator in Java](https://github.com/23IT50/Simple-Calculator)  
-Menu-driven calculator built using Java.  
-**Skills**: Java  
-
----
-
-### 🏬 [Superstore Sales Dashboard](https://github.com/Sornambal/Superstore-Sales-Dashboard)  
-Multi-page Power BI dashboard analyzing retail sales & customer behavior.  
-**Skills**: Power BI, Excel  
+### 🏆 Kaggle – Spaceship Titanic Classification (Top 3% Global)
+**Tech**: CatBoost · Feature Engineering · Stratified CV  
+- Ranked **72 / 2584 globally**  
+- Engineered domain-driven features and interaction terms  
+- Achieved ~0.90 CV accuracy with stable generalization
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sornambal&show_icons=true&theme=radical" alt="GitHub stats" height="160"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sornambal&theme=radical" alt="GitHub streak" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sornambal&show_icons=true&theme=radical" height="160"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sornambal&theme=radical" height="160"/>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sornambal&theme=radical" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sornambal&theme=radical" height="180"/>
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🏆 Achievements
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sornambal&theme=radical&no-frame=true&margin-w=10&row=1" alt="Trophies" />
-</p>
-
----
-
-## 📈 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sornambal&layout=compact&theme=radical" alt="Top Langs" />
-</p>
+- 🥇 Kaggle Top ~3% Global Rank (Spaceship Titanic)
+- 📈 ROC-AUC 0.92299 – Kaggle Playground Series
+- 🎓 Academic Topper – CGPA 9.29 / 10
+- 🏅 KITE Achiever Award
+- 🧠 National Hackathons: SIH, Trixathon, CITHackathon
 
 ---
 
-## 📬 Connect with Me  
+## 📬 Connect With Me
 
-- 📧 **Email**: [sornambalp97@gmail.com](mailto:sornambalp97@gmail.com)  
-- 💼 **LinkedIn**: [Sornambal P](https://www.linkedin.com/in/sornambal-p-b789132b8/)  
-- 🌐 **GitHub**: [github.com/Sornambal](https://github.com/Sornambal)  
-
----
+- 📧 Email: **sornambalp97@gmail.com**
+- 💼 LinkedIn: https://www.linkedin.com/in/sornambal
+- 🌐 GitHub: https://github.com/Sornambal
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=100&section=footer" />
