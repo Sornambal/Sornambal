@@ -1,86 +1,76 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Sornambal%20P&fontSize=40&fontColor=ffffff&animation=twinkling&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Sornambal%20P&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 <h3 align="center">
-AI / ML Engineer | Applied Machine Learning, NLP & LLM Systems | Python
+💡 AI Engineer | Generative AI | Machine Learning | Agentic Systems
 </h3>
 
 <p align="center">
-  <a href="https://github.com/Sornambal">
-    <img src="https://img.shields.io/github/followers/Sornambal?label=Followers&style=social" />
-  </a>
-  <a href="https://www.linkedin.com/in/sornambal">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sornambalp97@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sornambalp97%40gmail.com-red?logo=gmail&logoColor=white" />
-  </a>
+  <a href="https://github.com/Sornambal"><img src="https://img.shields.io/github/followers/Sornambal?style=social"/></a>
+  <a href="https://www.linkedin.com/in/sornambal-p-b789132b8/"><img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin"/></a>
+  <a href="https://www.kaggle.com/sornambalp"><img src="https://img.shields.io/badge/Kaggle-blue?logo=kaggle"/></a>
+  <a href="https://leetcode.com/u/Sornambal/"><img src="https://img.shields.io/badge/LeetCode-orange?logo=leetcode"/></a>
+  <a href="https://www.hackerrank.com/profile/sornambalp97"><img src="https://img.shields.io/badge/HackerRank-green?logo=hackerrank"/></a>
 </p>
 
 ---
 
-## 👋 About Me
+# 👋 About Me
 
-I’m **Sornambal P**, an **AI / ML Engineer–focused B.Tech Information Technology student (pre-final year)** with strong hands-on experience in **applied machine learning, NLP, and LLM-based systems**.
+I’m **Sornambal P**, a B.Tech Information Technology student (2023–2027) focused on building **real-world AI systems**.
 
-I specialize in building **RAG-based applications, agentic workflows, and data-to-model pipelines** using **Python**, modern **transformer models**, and **LLM frameworks**. My work emphasizes **structured reasoning, model reliability, evaluation, and real-world deployment**, rather than isolated experimentation.
+- 🤖 Agentic AI systems (LangGraph, workflows)
+- 📚 RAG-based intelligent applications
+- ⚙️ Production-ready ML pipelines
+- 📊 Kaggle Top 3% (Rank 72/2584)
 
-I’m a **Kaggle Top 3% global competitor**, where I focused on **feature engineering, validation strategies, and generalization**, translating well into production-oriented ML systems.
-
----
-
-## 🧠 Core Expertise
-
-- **Machine Learning & Deep Learning**: PyTorch, TensorFlow, Scikit-learn, LightGBM, CatBoost  
-- **LLMs & Agentic AI**: LangChain, LangGraph, autonomous agents, prompt engineering  
-- **NLP & Retrieval**: RAG pipelines, semantic search, embeddings  
-- **Vector Databases**: FAISS, Pinecone, SentenceTransformers  
-- **Data & Evaluation**: Feature engineering, cross-validation, ROC-AUC  
-- **APIs & Deployment**: FastAPI, Flask, Streamlit, Gradio  
-- **Databases**: MySQL, MongoDB  
-- **Programming**: Python, Java  
-- **Tools**: Git, GitHub, Kaggle  
+💡 I focus on **scalable systems, structured reasoning, and deployment-ready AI**
 
 ---
 
-## 🚀 Featured Projects 
+# 🧰 Tech Stack
 
-### 🧠 Smart News Summarizer Agent (LLM + Agentic Workflow)
-**Tech**: Python · LangChain · FLAN-T5 · Groq API · Tavily · Flask  
-- Built an **autonomous LLM agent** that decides search queries, filters sources, and generates structured summaries  
-- Implemented a **multi-stage pipeline**: query generation → relevance ranking → extraction → report generation  
-- Reduced manual information review using automated NLP workflows  
-- Deployed as an API with live demo  
+## 💻 Languages & Backend
+![Python](https://img.shields.io/badge/Python-blue?logo=python)
+![Java](https://img.shields.io/badge/Java-orange?logo=java)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript)
+![SQL](https://img.shields.io/badge/SQL-grey?logo=mysql)
 
----
+## 🧠 AI / ML
+![PyTorch](https://img.shields.io/badge/PyTorch-red?logo=pytorch)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-orange?logo=tensorflow)
+![Scikit-learn](https://img.shields.io/badge/ScikitLearn-blue?logo=scikit-learn)
 
-### 📄 AI Notes Chatbot (RAG-Based QA System)
-**Tech**: SentenceTransformers · FAISS · FLAN-T5 · Gradio  
-- Document-aware chatbot answering questions from uploaded PDFs  
-- Implemented **vector similarity search** with FAISS  
-- Designed for **scalable retrieval-augmented generation**
+## 🤖 Generative AI
+![LangChain](https://img.shields.io/badge/LangChain-black)
+![LangGraph](https://img.shields.io/badge/LangGraph-purple)
+![RAG](https://img.shields.io/badge/RAG-green)
+![LLaMA](https://img.shields.io/badge/LLaMA-yellow)
 
----
+## 🗄️ Databases & Vector DB
+![MySQL](https://img.shields.io/badge/MySQL-blue?logo=mysql)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?logo=mongodb)
+![FAISS](https://img.shields.io/badge/FAISS-grey)
 
-### 🧓 CareCircle – AI Elderly Care Assistant (Full-Stack System)
-**Tech**: Node.js · Express · MongoDB · React · Twilio  
-- Production-ready system for medicine reminders, SOS alerts, and caregiver dashboards  
-- Designed secure authentication and real-time notification workflows  
-- Architected backend to support future ML-driven health analytics
-
----
-
-### 🏆 Kaggle – Spaceship Titanic Classification (Top 3% Global)
-**Tech**: CatBoost · Feature Engineering · Stratified CV  
-- Ranked **72 / 2584 globally**  
-- Engineered domain-driven features and interaction terms  
-- Achieved ~0.90 CV accuracy with stable generalization
+## ⚙️ Tools & Deployment
+![FastAPI](https://img.shields.io/badge/FastAPI-teal?logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-black?logo=flask)
+![Git](https://img.shields.io/badge/Git-orange?logo=git)
+![Docker](https://img.shields.io/badge/Docker-blue?logo=docker)
 
 ---
 
-## 📊 GitHub Stats
+# 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Sornambal&theme=radical&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+# 📊 GitHub Overview
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Sornambal&show_icons=true&theme=radical" height="160"/>
@@ -93,22 +83,67 @@ I’m a **Kaggle Top 3% global competitor**, where I focused on **feature engine
 
 ---
 
-## 🏆 Achievements
+# 📈 Contribution & Activity
 
-- 🥇 Kaggle Top ~3% Global Rank (Spaceship Titanic)
-- 📈 ROC-AUC 0.92299 – Kaggle Playground Series
-- 🎓 Academic Topper – CGPA 9.29 / 10
-- 🏅 KITE Achiever Award
-- 🧠 National Hackathons: SIH, Trixathon, CITHackathon
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sornambal&theme=react-dark" />
+</p>
 
 ---
 
-## 📬 Connect With Me
+# 🚀 Featured Projects
 
-- 📧 Email: **sornambalp97@gmail.com**
-- 💼 LinkedIn: https://www.linkedin.com/in/sornambal-p-b789132b8/
-- 🌐 GitHub: https://github.com/Sornambal
+## 🤖 Job Application Intelligence System
+- Multi-agent AI system using LangGraph  
+- Automates email parsing & job tracking  
+- Real-time dashboard + WhatsApp alerts  
+
+## 📄 AI Notes Chatbot (RAG)
+- Document-based Q&A chatbot  
+- FAISS + embeddings + LLM  
+
+## 📰 Smart News Summarizer Agent
+- Autonomous pipeline (search → summarize)  
+- Multi-step reasoning  
+
+## 🧓 CareCircle (Full Stack)
+- Real-time alerts & dashboards  
+- Scalable backend system  
+
+---
+
+# 🏆 Achievements
+
+- 🥇 Top 3% Kaggle (Rank 72/2584)  
+- 📊 ROC-AUC 0.92299  
+- 🎓 Academic Topper (CGPA 9.29)  
+- 🏅 KITE Achiever Award  
+- 🚀 Top 24 – National Hackathon  
+
+---
+
+# 🧠 LeetCode Stats
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=100&section=footer" />
+  <img src="https://leetcard.jacoblin.cool/Sornambal?theme=dark&font=baloo&ext=heatmap" />
+</p>
+
+---
+
+# 📬 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/sornambal-p-b789132b8/  
+- 💻 GitHub: https://github.com/Sornambal  
+- 🧠 Kaggle: https://www.kaggle.com/sornambalp  
+- 🧩 LeetCode: https://leetcode.com/u/Sornambal/  
+- 🧪 HackerRank: https://www.hackerrank.com/profile/sornambalp97  
+
+---
+
+<p align="center">
+  ⚡ “Building AI systems that actually work in the real world”
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" />
 </p>
